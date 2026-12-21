@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build files
+bin/
+obj/
+
+# Logs
+Logs/
+*.log
+
+# Sensitive configuration
+.env
+appsettings.Local.json
