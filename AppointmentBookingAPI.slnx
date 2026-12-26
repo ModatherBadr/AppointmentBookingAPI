@@ -1,5 +1,7 @@
-<Solution>
-  <Project Path="../AppointmentBookingBusinessLayer/AppointmentBookingBusinessLayer.csproj" />
-  <Project Path="../AppointmentBookingDataAccessLayer/AppointmentBookingDataAccessLayer.csproj" />
+﻿<Solution>
+  <Project Path="AppointmentBookingBusinessLayer/AppointmentBookingBusinessLayer.csproj" />
+  <Project Path="AppointmentBookingDataAccessLayer/AppointmentBookingDataAccessLayer.csproj" />
   <Project Path="AppointmentBookingAPI.csproj" />
+  <Project Path="AppointmentBooking.Tests/AppointmentBooking.Tests.csproj" />
 </Solution>
+
